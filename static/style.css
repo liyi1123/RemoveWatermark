@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(140deg, #f1f5f9, #e2e8f0);
+  color: #1f2937;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 24px auto 40px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.hint {
+  margin: 0 0 16px;
+  color: #4b5563;
+}
+
+.panel,
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+button {
+  border: none;
+  background: #0f766e;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+.workspace,
+.result {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 10px;
+}
+
+.viewer-wrap {
+  position: relative;
+  display: inline-block;
+  width: min(520px, 100%);
+  border: 1px dashed #94a3b8;
+  background: #fff;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+.viewer-wrap canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: crosshair;
+  z-index: 5;
+}
+
+.status {
+  margin-top: 14px;
+  min-height: 22px;
+  color: #0f172a;
+}
+
+.task-list {
+  display: grid;
+  gap: 14px;
+}
+
+.task-item {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.task-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.task-name {
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.task-meta {
+  color: #475569;
+  font-size: 13px;
+}
+
+.task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.task-result {
+  margin-top: 8px;
+}
+
+.task-result a {
+  color: #0f766e;
+}
+
+.merge-result {
+  margin-top: 10px;
+}
+
+#mergedVideo {
+  width: min(720px, 100%);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.merge-queue {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.merge-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  cursor: grab;
+}
+
+.merge-item.dragging {
+  opacity: 0.6;
+}
+
+.merge-item video {
+  width: 120px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.merge-item-name {
+  font-size: 14px;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.hidden {
+  display: none !important;
+}

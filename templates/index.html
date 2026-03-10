@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watermark Remover</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Batch Image/Video Watermark Remover</h1>
+      <p class="hint">Upload one or more files. Each item supports its own rectangle selection and processing.</p>
+
+      <div class="panel">
+        <input id="fileInput" type="file" accept="image/*,video/*" multiple />
+        <button id="uploadBtn" type="button">Upload Selected</button>
+        <button id="checkEnvBtn" type="button">Check Environment</button>
+      </div>
+
+      <section class="workspace">
+        <h2>Tasks</h2>
+        <div id="taskList" class="task-list"></div>
+      </section>
+
+      <section class="workspace">
+        <h2>Merge Videos (Direct Upload)</h2>
+        <div class="actions">
+          <input id="mergeFileInput" type="file" accept="video/*" />
+          <button id="mergeUploadBtn" type="button">Upload Videos</button>
+          <button id="mergeBtn" type="button">Merge Uploaded Videos</button>
+          <span id="mergeHint">Upload one by one. Drag to reorder before merge.</span>
+        </div>
+        <p id="mergeQueueInfo" class="hint">No merge batch uploaded.</p>
+        <div id="mergeQueueList" class="merge-queue"></div>
+        <div id="mergeResult" class="merge-result hidden">
+          <video id="mergedVideo" controls></video>
+          <a id="mergedDownload" href="#" download>Download Merged Video</a>
+        </div>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
